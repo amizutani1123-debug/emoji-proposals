@@ -2,7 +2,7 @@
 
 Four proposed emoji, authored as vector graphics.
 
-**Course:** Advanced Design Informatics (デザイン情報学特論), Nagasaki University
+**Course:** Advanced Design Informatics (デザイン情報学特論), Nagasaki University  
 **Student ID:** 54126648 **Name:** 水谷 歩夢 (Ayumu Mizutani)
 
 ## Files
